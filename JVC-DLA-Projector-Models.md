@@ -112,7 +112,7 @@ Lamp: PK-L2210U (1300L)
 ---
 ### 2011
 
-New: PK-L2210U lamp (1300L), all new design
+New: PK-L2210U lamp (1300L), HDMI 1.4a, all new design
 
 - RS40/X3 - 50K:1  ($4.5K)
 - RS50/X7 - 70K:1 ($8K) lamp iris
