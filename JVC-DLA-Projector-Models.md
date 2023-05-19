@@ -67,7 +67,7 @@ New: PK-L2615U lamp, e-shift4, 18Gbps HDMI w/HDCP2.2, HDR
 ---
 ### 2014 (eshift-3)
 
-New: e-shift3, 4K input, dynamic iris
+New: e-shift3, HDMI 1.4 (4K60), dynamic iris
 
 Lamp: PK-L2312UP
 
