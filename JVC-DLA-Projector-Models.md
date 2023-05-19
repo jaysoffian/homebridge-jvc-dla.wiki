@@ -1,6 +1,6 @@
 # JVC DLA Projector Models
 
-### 2021 NZ (Laser, 4K)
+### 2021 NZ (4K laser)
 
 New: laser, 8K e-shift, 8K60p/4K120p 48Gbps HDMI w/HDCP 2.3
 
@@ -8,15 +8,17 @@ New: laser, 8K e-shift, 8K60p/4K120p 48Gbps HDMI w/HDCP 2.3
 - RS3100/NZ8 - 80K:1  / 2500L ($16K)
 - RS4100/NZ9 - 100K:1 / 3000L ($26K), 100 mm lens
 
-### 2021 NP (PK-L2618U, 4K)
+### 2021 NP (4K)
 
 New: 4K120p 48Gbps HDMI w/HDCP 2.3, improved electronics
 
+Lamp: PK-L2618U
+
 - RS1100/NP5 - 40K:1 / 1900L ($7K) 4K120p (no 8K e-shift)
 
-### 2019 (PK-L2618U, 4K)
+### 2019 ( 4K)
 
-New: lamp, design, native 4K, dynamic tone mapping
+New: PK-L2618U lamp, design, native 4K, dynamic tone mapping
 
 - RS1000/NX5 - 40K:1 / 1800L ($6K)
 - RS2000/NX7 - 80K:1 / 1900L ($9K)
@@ -25,9 +27,11 @@ New: lamp, design, native 4K, dynamic tone mapping
 [Press Release](http://pro.jvc.com/pro/pr/2018/consumer/cedia_2018_release.html)
 
 ---
-### 2018 (PK-L2615U, e-shift5)
+### 2018 (e-shift5)
 
 New: D.I works in HDR mode
+
+Lamp: PK-L2615U
 
 - RS440/X590R - 40K:1 / 1800L ($4K)
 - [RS540](http://pro.jvc.com/prof/attributes/features.jsp?model_id=MDL102505)/X790R - 130K:1 / 1900L ($6K, lowered to $4K for 2019)
@@ -36,9 +40,11 @@ New: D.I works in HDR mode
 [Press Release](http://pro.jvc.com/pro/pr/2017/consumer/CEDIA17_new_eshift5_projectors.html) /
 [Projector Central](https://www.projectorcentral.com/news_story_2186.htm)
 
-### 2017 (PK-L2615U, e-shift4)
+### 2017 (e-shift4)
 
 New: Improved HDR Mode
+
+Lamp: PK-L2615U
 
 - RS420/X570R - 40K:1 / 1800L ($4K)
 - [RS520](http://pro.jvc.com/prof/attributes/features.jsp?model_id=MDL102474)/X770R - 130K:1 / 1900L ($7K)
@@ -47,9 +53,9 @@ New: Improved HDR Mode
 [Press Release](http://pro.jvc.com/pro/pr/2017/ces/CES17_new_eshift4_projectors.html) /
 [Projector Central](https://www.projectorcentral.com/news_story_2146.htm)
 
-### 2016 (PK-L2615U, e-shift4)
+### 2016 (e-shift4)
 
-New: e-shift4, 18Gbps HDMI w/HDCP2.2
+New: PK-L2615U lamp, e-shift4, 18Gbps HDMI w/HDCP2.2
 
 - [RS400](http://pro.jvc.com/prof/attributes/features.jsp?model_id=MDL102389)/X550R - 40K:1 / 1700L ($4K)
 - RS500/X750R - 120K:1 / 1800L ($7K)
@@ -59,9 +65,11 @@ New: e-shift4, 18Gbps HDMI w/HDCP2.2
 [Projector Central](https://www.projectorcentral.com/news_story_2070.htm)
 
 ---
-### 2014 (PK-L2312UP, eshift-3)
+### 2014 (eshift-3)
 
 New: e-shift3, 4K input, dynamic iris
+
+Lamp: PK-L2312UP
 
 - RS49/X500R - 60K:1 ($5K)
 - RS4910 - 60K:1 ($5.2K)
@@ -73,7 +81,7 @@ New: e-shift3, 4K input, dynamic iris
 [Projector Central](https://www.projectorcentral.com/news_story_1926.htm)
 
 ---
-### 2013 (PK-L2312UP, e-shift2)
+### 2013 (e-shift2)
 
 New: e-shift2, PK-L2312UP lamp
 
@@ -87,9 +95,11 @@ New: e-shift2, PK-L2312UP lamp
 [Projector Central](https://www.projectorcentral.com/news_story_1792.htm)
 
 ---
-### 2012 (PK-L2210U, e-shift)
+### 2012 (e-shift)
 
 New: e-shift, lamp iris
+
+Lamp: PK-L2210U (1300L)
 
 - RS45/X30 - 50K:1 ($3.5K)
 - RS4800 - 55K:1  ($5K) 
@@ -100,7 +110,7 @@ New: e-shift, lamp iris
 [Projector Central](https://www.projectorcentral.com/news_story_1662.htm)
 
 ---
-### 2011 (PK-L2210U)
+### 2011
 
 New: PK-L2210U lamp (1300L), all new design
 
@@ -112,7 +122,11 @@ New: PK-L2210U lamp (1300L), all new design
 [Projector Central](https://www.projectorcentral.com/news_story_1514.htm)
 
 ---
-### 2010 (BHL5010-S)
+### 2010
+
+New: ???
+
+Lamp: BHL5010-S
 
 - HD550 ($5K)
 - RS15 - 32K:1 ($5.5K)
@@ -122,9 +136,11 @@ New: PK-L2210U lamp (1300L), all new design
 [Press Release](http://pro.jvc.com/pro/pr/2009/cedia/RS_projectors.html) /
 [Projector Central](https://www.projectorcentral.com/news_story_1364.htm)
 
-### 2009 (BHL5010-S)
+### 2009
 
 New: Everything
+
+Lamp: BHL5010-S
 
 - RS10/DLA-HD350 - 17K:1/15K:1 ($6K)
 - RS20/DLA-HD750 - 30K:1 ($8K)
