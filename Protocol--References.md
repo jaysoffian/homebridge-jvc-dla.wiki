@@ -13,6 +13,8 @@ JVC D-ILA Projector RS-232C, LAN and Infrared Remote Control Guide (2011)
 
 https://support.jvc.com/consumer/support/documents/DILAremoteControlGuide.pdf
 
+---
+
 D-ILA® Projector Cedia Command Communication Specification (2013)
 
 - DLA-RS46
@@ -23,6 +25,8 @@ D-ILA® Projector Cedia Command Communication Specification (2013)
 
 http://pro.jvc.com/pro/attributes/PRESENT/manual/2013_model_JVC_Prof_Version_v1.2%20English.pdf
 
+---
+
 D-ILA® Projector RS232 Command Communication Specification (2014)
 
 - DLA-RS49
@@ -31,6 +35,8 @@ D-ILA® Projector RS232 Command Communication Specification (2014)
 - DLA-RS67/RS6710
 
 http://pro.jvc.com/pro/attributes/PRESENT/manual/RS_Model_2014_RS232_Command_Spec.pdf
+
+---
 
 D-ILA® Projector JVC External Control Command Communication Specification (2015)
 
@@ -41,6 +47,8 @@ D-ILA® Projector JVC External Control Command Communication Specification (2015
 
 https://support.jvc.com/consumer/support/documents/2015model_JVC_External_Control_Command_spec_v1_0.pdf
 
+---
+
 D-ILA® Projector External Communication Specification (2017)
 
 - DLA-X570R, RS420 Series
@@ -49,6 +57,16 @@ D-ILA® Projector External Communication Specification (2017)
 
 http://pro.jvc.com/pro/attributes/PRESENT/manual/MK8_Ext_spec_v1_0%20English_Final.pdf
 
+---
+
+Can't find link to documentation for:
+
+- DLA-X590R, RS440
+- DLA-X790R, RS540
+- DLA-X990, RS640
+
+---
+
 D-ILA Projector External Command Communication Specification (2018)
 
 - B2A1: DLA-RS3000, NX9, NX11, V9R Series
@@ -56,6 +74,8 @@ D-ILA Projector External Command Communication Specification (2018)
 - B2A3: DLA-RS1000, NX5, N5, N6, V5 Series
 
 https://www.us.jvc.com/projectors/pdf/2018_ILA-FPJ_Ext_Command_List_v1.2.pdf
+
+---
 
 D-ILA Projector 2021 Model LAN connection specification
 
