@@ -2,7 +2,7 @@
 
 ### 2021 NZ
 
-Laser, 8K e-shift, 8K60p/4K120p 48Gbps HDMI w/HDCP 2.3
+New: laser, 8K e-shift, 8K60p/4K120p 48Gbps HDMI w/HDCP 2.3
 
 - RS2100/NZ7 - 40K:1 / 2200L ($10K)
 - RS3100/NZ8 - 80K:1  / 2500L ($16K)
@@ -10,14 +10,15 @@ Laser, 8K e-shift, 8K60p/4K120p 48Gbps HDMI w/HDCP 2.3
 
 ### 2021 NP
 
-PK-L2618U lamp, 4K120p 48Gbps HDMI w/HDCP 2.3
+New: 4K120p 48Gbps HDMI w/HDCP 2.3, improved electronics
+
+PK-L2618U lamp
 
 - RS1100/NP5 - 40K:1 / 1900L ($7K) 4K120p (no 8K e-shift)
 
-------------------------------------------------
-PK-L2618U lamp, New design, Native 4K, Dynamic HDR tone mapping
-
 ### 2019
+
+New: PK-L2618U lamp, design, native 4K, dynamic tone mapping
 
 [Press Release](http://pro.jvc.com/pro/pr/2018/consumer/cedia_2018_release.html)
 
@@ -25,10 +26,11 @@ PK-L2618U lamp, New design, Native 4K, Dynamic HDR tone mapping
 - RS2000/NX7 - 80K:1 / 1900L ($9K)
 - RS3000/NX9 - 100K:1 / 2200L ($18K) 8K e-shift, 100 mm lens
 
-------------------------------------------------
-PK-L2615U lamp, 18Gbps HDMI w/HDCP2.2
+### 2018 (e-shift5)
 
-### 2018 (e-shift5, D.I works in HDR mode)
+New: D.I works in HDR mode
+
+PK-L2615U lamp, 18Gbps HDMI w/HDCP2.2
 
 [Press Release](http://pro.jvc.com/pro/pr/2017/consumer/CEDIA17_new_eshift5_projectors.html)
 
@@ -38,7 +40,11 @@ PK-L2615U lamp, 18Gbps HDMI w/HDCP2.2
 
 [Projector Central](https://www.projectorcentral.com/news_story_2186.htm)
 
-### 2017 (improved HDR mode)
+### 2017
+
+New: Improved HDR Mode
+
+PK-L2615U lamp, 18Gbps HDMI w/HDCP2.2
 
 [Press Release](http://pro.jvc.com/pro/pr/2017/ces/CES17_new_eshift4_projectors.html)
 
@@ -48,7 +54,9 @@ PK-L2615U lamp, 18Gbps HDMI w/HDCP2.2
 
 [Projector Central](https://www.projectorcentral.com/news_story_2146.htm)
 
-### 2016 (eshift-4)
+### 2016 (e-shift4)
+
+New: e-shift4
 
 [Press Release](http://pro.jvc.com/pro/pr/2015/releases/jvc_cedia.html)
 
@@ -58,14 +66,13 @@ PK-L2615U lamp, 18Gbps HDMI w/HDCP2.2
 
 [Projector Central](https://www.projectorcentral.com/news_story_2070.htm)
 
-------------------------------------------------
-PK-L2312UP lamp, 1300L
-
 ### 2014 (eshift-3)
 
-Native 4K input, dynamic iris
+New: e-shift3, 4K input, dynamic iris
 
 [Press Release](http://pro.jvc.com/pro/pr/2013/releases/cedia.html)
+
+PK-L2312UP lamp (1300L)
 
 - RS49/X500R - 60K:1 ($5K)
 - RS4910 - 60K:1 ($5.2K)
@@ -77,7 +84,11 @@ Native 4K input, dynamic iris
 
 ### 2013 (e-shift2)
 
+New: PK-L2312UP lamp (1300L), e-shift2
+
 [Press Release](http://pro.jvc.com/pro/pr/2012/releases/cedia2012.html)
+
+PK-L2312UP lamp (1300L)
 
 - RS46/X35 - 50K:1 ($3.5K) no e-shift
 - RS48/X55R - 50K:1 ($5K)
@@ -87,12 +98,13 @@ Native 4K input, dynamic iris
 
 [Projector Central](https://www.projectorcentral.com/news_story_1792.htm)
 
-------------------------------------------------
-PK-L2210U lamp, 1300L
+### 2012 (e-shift)
 
-### 2012
+New: e-shift, lamp iris
 
 [Press Release](http://pro.jvc.com/pro/pr/2011/releases/cedia11_projectors.html)
+
+PK-L2210U lamp (1300L)
 
 - RS45/X30 - 50K:1 ($3.5K)
 - RS4800 - 55K:1  ($5K) 
@@ -103,6 +115,8 @@ PK-L2210U lamp, 1300L
 
 ### 2011
 
+New: PK-L2210U lamp (1300L)
+
 [Press Release](http://pro.jvc.com/pro/pr/2010/releases/cedia10_projectors.html)
 
 - RS40/X3 - 50K:1  ($4.5K)
@@ -111,12 +125,11 @@ PK-L2210U lamp, 1300L
 
 [Projector Central](https://www.projectorcentral.com/news_story_1514.htm)
 
-------------------------------------------------
-BHL5010-S lamp, 800L
-
 ### 2010
 
 [Press Release](http://pro.jvc.com/pro/pr/2009/cedia/RS_projectors.html)
+
+BHL5010-S lamp (800L)
 
 - HD550 ($5K)
 - RS15 - 32K:1 ($5.5K)
@@ -128,6 +141,8 @@ BHL5010-S lamp, 800L
 ### 2009
 
 [Press Release](http://pro.jvc.com/pro/pr/2008/cedia/JVC_projectors_cedia08_thx.html)
+
+BHL5010-S lamp (800L)
 
 - RS10/DLA-HD350 - 17K:1/15K:1 ($6K)
 - RS20/DLA-HD750 - 30K:1 ($8K)
