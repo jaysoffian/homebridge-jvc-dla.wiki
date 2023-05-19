@@ -16,7 +16,7 @@ Lamp: PK-L2618U
 
 - RS1100/NP5 - 40K:1 / 1900L ($7K) 4K120p (no 8K e-shift)
 
-### 2019 ( 4K)
+### 2019 (4K)
 
 New: PK-L2618U lamp, design, native 4K, dynamic tone mapping
 
@@ -55,7 +55,7 @@ Lamp: PK-L2615U
 
 ### 2016 (e-shift4)
 
-New: PK-L2615U lamp, e-shift4, 18Gbps HDMI w/HDCP2.2
+New: PK-L2615U lamp, e-shift4, 18Gbps HDMI w/HDCP2.2, HDR
 
 - [RS400](http://pro.jvc.com/prof/attributes/features.jsp?model_id=MDL102389)/X550R - 40K:1 / 1700L ($4K)
 - RS500/X750R - 120K:1 / 1800L ($7K)
