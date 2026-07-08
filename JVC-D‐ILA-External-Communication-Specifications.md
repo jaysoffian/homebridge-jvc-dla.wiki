@@ -1,6 +1,6 @@
-JVC D-ILA Projector LAN connection specification archive
+Copies of JVC D-ILA Projector LAN connection specifications. These tend to bit rot off the internet.
 
-I've attached PDF copies as well as linked to archived copies where I could find them.
+I've attached the PDFs as well as linked to archived copies elsewhere where I could find them.
 
 #### 2024 Models
 
