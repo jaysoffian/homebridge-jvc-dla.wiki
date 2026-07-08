@@ -9,13 +9,13 @@ I've attached PDF copies as well as linked to archived copies where I could find
 - NZ800 / RS3200
 - NZ900 / RS4200
 
-[2024-11-06 2024-D_ILA_External_command_(Ver1.0).pdf](https://github.com/user-attachments/files/29811893/2024-11-06.2024-D_ILA_External_command_.Ver1.0.pdf)
-([Original URL](https://www.jvc.com/usa/projectors/installers-calibrators/external-command-communication-specification/))
-([Archive Today](http://archive.today/2026.07.08-175237/https://www.jvc.com/usa/projectors/installers-calibrators/external-command-communication-specification/))
-
 [2024-12-09 LANconnection_spec_2024_EN.pdf](https://github.com/user-attachments/files/29811894/2024-12-09.LANconnection_spec_2024_EN.pdf)
 ([Original URL](https://www.jvc.com/usa/projectors/installers-calibrators/lan-connection-specification/))
 ([Archive Today](http://archive.today/2026.07.08-173335/https://www.jvc.com/usa/projectors/installers-calibrators/lan-connection-specification/))
+
+[2024-11-06 2024-D_ILA_External_command_(Ver1.0).pdf](https://github.com/user-attachments/files/29811893/2024-11-06.2024-D_ILA_External_command_.Ver1.0.pdf)
+([Original URL](https://www.jvc.com/usa/projectors/installers-calibrators/external-command-communication-specification/))
+([Archive Today](http://archive.today/2026.07.08-175237/https://www.jvc.com/usa/projectors/installers-calibrators/external-command-communication-specification/))
 
 #### 2021 Models
 
@@ -24,11 +24,11 @@ I've attached PDF copies as well as linked to archived copies where I could find
 - DLA-RS2100, NZ7, N88, V70R Series
 - DLA-RS1100, NP5, N78(7), V50 Series
 
-[2021-07-27 2021_ILA-FPJ_Ext_Command_List_v1.0.pdf](https://github.com/user-attachments/files/29812983/2021-07-27.2021_ILA-FPJ_Ext_Command_List_v1.0.pdf) 
-([AVS Forum](https://www.avsforum.com/attachments/jvcprojector-cpp-2021_ila-fpj_ext_command_list_v1-0-pdf.3220704/))
-
 [2021-12-08 2021_ILA-FPJ_Ext_Command_List_v1.1.pdf](https://github.com/user-attachments/files/29812990/2021-12-08.2021_ILA-FPJ_Ext_Command_List_v1.1.pdf) 
 ([AVS Forum](https://www.avsforum.com/attachments/jvcprojector-cpp-2021_ila-fpj_ext_command_list_v1-1-pdf.3220703/))
+
+[2021-07-27 2021_ILA-FPJ_Ext_Command_List_v1.0.pdf](https://github.com/user-attachments/files/29812983/2021-07-27.2021_ILA-FPJ_Ext_Command_List_v1.0.pdf) 
+([AVS Forum](https://www.avsforum.com/attachments/jvcprojector-cpp-2021_ila-fpj_ext_command_list_v1-0-pdf.3220704/))
 
 #### 2018 Models
 
