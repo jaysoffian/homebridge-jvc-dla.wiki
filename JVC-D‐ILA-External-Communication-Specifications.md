@@ -5,9 +5,9 @@
 - NZ800 / RS3200
 - NZ900 / RS4200
 
-https://www.jvc.com/usa/projectors/installers-calibrators/lan-connection-specification/
+http://archive.today/2026.07.08-173335/https://www.jvc.com/usa/projectors/installers-calibrators/lan-connection-specification/
 
-https://www.jvc.com/usa/projectors/installers-calibrators/external-command-communication-specification/
+http://archive.today/2026.07.08-175237/https://www.jvc.com/usa/projectors/installers-calibrators/external-command-communication-specification/
 
 [2024-11-06 2024-D_ILA_External_command_(Ver1.0).pdf](https://github.com/user-attachments/files/29811893/2024-11-06.2024-D_ILA_External_command_.Ver1.0.pdf)
 
