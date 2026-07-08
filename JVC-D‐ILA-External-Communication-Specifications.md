@@ -25,10 +25,10 @@ I've attached the PDFs as well as linked to archived copies elsewhere where I co
 - DLA-RS1100, NP5, N78(7), V50 Series
 
 [2021-12-08 2021_ILA-FPJ_Ext_Command_List_v1.1.pdf](https://github.com/user-attachments/files/29812990/2021-12-08.2021_ILA-FPJ_Ext_Command_List_v1.1.pdf) 
-([AVS Forum](https://www.avsforum.com/attachments/jvcprojector-cpp-2021_ila-fpj_ext_command_list_v1-1-pdf.3220703/))
+([AVS Forum](https://www.avsforum.com/attachments/jvcprojector-cpp-2021_ila-fpj_ext_command_list_v1-1-pdf.3220703/) from [this post](https://www.avsforum.com/posts/61229707/))
 
 [2021-07-27 2021_ILA-FPJ_Ext_Command_List_v1.0.pdf](https://github.com/user-attachments/files/29812983/2021-07-27.2021_ILA-FPJ_Ext_Command_List_v1.0.pdf) 
-([AVS Forum](https://www.avsforum.com/attachments/jvcprojector-cpp-2021_ila-fpj_ext_command_list_v1-0-pdf.3220704/))
+([AVS Forum](https://www.avsforum.com/attachments/jvcprojector-cpp-2021_ila-fpj_ext_command_list_v1-0-pdf.3220704/) from [this post](https://www.avsforum.com/posts/61229707/))
 
 #### 2018 Models
 
