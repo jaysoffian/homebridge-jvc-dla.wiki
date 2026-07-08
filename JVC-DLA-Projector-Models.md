@@ -1,6 +1,6 @@
 # JVC DLA Projector Models
 
-## 2024 NZ (4K laser)
+# ## 2024 NZ (4K laser)
 
 All laser. RS1200/2200 in a new chassis. All models now feature high contrast optical block.
 
