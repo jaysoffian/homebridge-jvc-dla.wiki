@@ -85,3 +85,15 @@ D-ILA Projector 2021 Model LAN connection specification
 - NZ9 / RS4100
 
 https://www.snapav.com/wcsstore/ExtendedSitesCatalogAssetStore/attachments/documents/ProjectionScreens/SupportDocuments/ILAFPJ2021_LANconnection_spec_EN.pdf
+
+---
+
+D-ILA Projector 2024 Model LAN connection specification
+
+- NZ500 / RS1200
+- NZ700 / RS2200
+- NZ800 / RS3200
+- NZ900 / RS4200
+
+https://www.jvc.com/usa/projectors/installers-calibrators/lan-connection-specification/
+
