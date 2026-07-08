@@ -1,5 +1,15 @@
 # JVC DLA Projector Models
 
+## 2024 NZ (4K laser)
+
+All laser. RS1200/2200 in a new chassis. All models now feature high contrast optical block.
+
+* RS1200/2200. New chassis. Rear exhaust. New 80mm lens. 5 installation modes. No CMD. No 3D. 4K/60Hz max. No low-latency.
+    * RS1200/NZ500 - 40K:1 / 2000L.
+    * RS2200/NZ700 - 80K:1 / 2300L. Gen3 4K D-ILA.Adds second iris, P3 filter (less light than NZ500 with filter engaged).
+* RS3200/NZ800 - 100K:1 / 2700L. Gen3 4K D-ILA. 8K e-shift. 65mm lens.
+* RS4200/NZ900 - 150K:1 / 3300L. Gen3 4K D-ILA. 8K e-shift. 100mm lens.
+
 ### 2021 NZ (4K laser)
 
 New: laser, 8K e-shift, 8K60p/4K120p 48Gbps HDMI w/HDCP 2.3
